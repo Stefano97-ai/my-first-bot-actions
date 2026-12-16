@@ -1,0 +1,19 @@
+name: Mi primer workflow
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  saludar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Decir hola
+        run: echo "Hola, esto corre en la nube"
+
+      - name: Ver en qué máquina estoy
+        run: |
+          uname -a
+          date
